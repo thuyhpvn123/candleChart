@@ -1,0 +1,498 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint64",
+						"name": "openTime",
+						"type": "uint64"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "openPrice",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "highPrice",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "lowPrice",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "closePrice",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "volume",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint64",
+						"name": "closeTime",
+						"type": "uint64"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "quoteAssetVolume",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint32",
+						"name": "numberOfTrades",
+						"type": "uint32"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "takerBuyBaseVolume",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "takerBuyQuoteVolume",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "bool",
+						"name": "isClose",
+						"type": "bool"
+					}
+				],
+				"name": "CandleCreated",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"components": [
+							{
+								"internalType": "uint64",
+								"name": "openTime",
+								"type": "uint64"
+							},
+							{
+								"internalType": "uint256",
+								"name": "openPrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "highPrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "lowPrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "closePrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "volume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint64",
+								"name": "closeTime",
+								"type": "uint64"
+							},
+							{
+								"internalType": "uint256",
+								"name": "quoteAssetVolume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint32",
+								"name": "numberOfTrades",
+								"type": "uint32"
+							},
+							{
+								"internalType": "uint256",
+								"name": "takerBuyBaseVolume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "takerBuyQuoteVolume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "unused",
+								"type": "uint256"
+							},
+							{
+								"internalType": "bool",
+								"name": "isClose",
+								"type": "bool"
+							}
+						],
+						"internalType": "struct CandleRecord",
+						"name": "candle",
+						"type": "tuple"
+					}
+				],
+				"name": "addCandle",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "candleCount",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint64",
+						"name": "",
+						"type": "uint64"
+					}
+				],
+				"name": "candles",
+				"outputs": [
+					{
+						"internalType": "uint64",
+						"name": "openTime",
+						"type": "uint64"
+					},
+					{
+						"internalType": "uint256",
+						"name": "openPrice",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "highPrice",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "lowPrice",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "closePrice",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "volume",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint64",
+						"name": "closeTime",
+						"type": "uint64"
+					},
+					{
+						"internalType": "uint256",
+						"name": "quoteAssetVolume",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint32",
+						"name": "numberOfTrades",
+						"type": "uint32"
+					},
+					{
+						"internalType": "uint256",
+						"name": "takerBuyBaseVolume",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "takerBuyQuoteVolume",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "unused",
+						"type": "uint256"
+					},
+					{
+						"internalType": "bool",
+						"name": "isClose",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "factory",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "limit",
+						"type": "uint256"
+					}
+				],
+				"name": "fetchCandlesFromManagers",
+				"outputs": [
+					{
+						"components": [
+							{
+								"internalType": "uint64",
+								"name": "openTime",
+								"type": "uint64"
+							},
+							{
+								"internalType": "uint256",
+								"name": "openPrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "highPrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "lowPrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "closePrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "volume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint64",
+								"name": "closeTime",
+								"type": "uint64"
+							},
+							{
+								"internalType": "uint256",
+								"name": "quoteAssetVolume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint32",
+								"name": "numberOfTrades",
+								"type": "uint32"
+							},
+							{
+								"internalType": "uint256",
+								"name": "takerBuyBaseVolume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "takerBuyQuoteVolume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "unused",
+								"type": "uint256"
+							},
+							{
+								"internalType": "bool",
+								"name": "isClose",
+								"type": "bool"
+							}
+						],
+						"internalType": "struct CandleRecord[]",
+						"name": "",
+						"type": "tuple[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getCandles",
+				"outputs": [
+					{
+						"components": [
+							{
+								"internalType": "uint64",
+								"name": "openTime",
+								"type": "uint64"
+							},
+							{
+								"internalType": "uint256",
+								"name": "openPrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "highPrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "lowPrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "closePrice",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "volume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint64",
+								"name": "closeTime",
+								"type": "uint64"
+							},
+							{
+								"internalType": "uint256",
+								"name": "quoteAssetVolume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint32",
+								"name": "numberOfTrades",
+								"type": "uint32"
+							},
+							{
+								"internalType": "uint256",
+								"name": "takerBuyBaseVolume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "takerBuyQuoteVolume",
+								"type": "uint256"
+							},
+							{
+								"internalType": "uint256",
+								"name": "unused",
+								"type": "uint256"
+							},
+							{
+								"internalType": "bool",
+								"name": "isClose",
+								"type": "bool"
+							}
+						],
+						"internalType": "struct CandleRecord[]",
+						"name": "",
+						"type": "tuple[]"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/manager/Candel/CandleManagerV3.sol": "CandleManagerV3"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": [],
+		"viaIR": true
+	},
+	"sources": {
+		"contracts/interface/ICandleManager.sol": {
+			"keccak256": "0x1c262c4d9240b536ea2b16902f3d70687b7e739eae9d7b13e6d93089cbcb7691",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://44338a5b076fc01b05a602e2253d2376968ca30f4e1c0e11508d04dde7dc052a",
+				"dweb:/ipfs/QmeesghPYyyBG75ypFW5yab9S1wRk1diWYDTZvLfEnGi2R"
+			]
+		},
+		"contracts/manager/Candel/CandleManagerV3.sol": {
+			"keccak256": "0x873dc0d2cc6dc60fa4376bbaabc48ee5d250fd28b81a917f250c72b8e70ef913",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://31d30804fe67a049ff9553e338519357c2be75872a061285dbefd08192c9871a",
+				"dweb:/ipfs/QmZXpnyHEty3swjpJbYBrz39EwYEbHFcftuTa2LZQJa6KW"
+			]
+		},
+		"contracts/struct/CandleStruct.sol": {
+			"keccak256": "0x1bb1f3669f7f3877b5131d8ed82901d48c22abec1361c86c304706da9b7368dc",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://5f8177d9486eeb607dc35a2a42a5cc088776f5fdccad6b7e841f384b945ac0f2",
+				"dweb:/ipfs/QmT3Ajymzh2bPtkWfzhLMPXVTKUr3qpfwiKn8Zh7CbWRMG"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,802 @@
+{
+	"id": "22eb00ef162299d83c88b247ab5a1eab",
+	"_format": "hh-sol-build-info-1",
+	"solcVersion": "0.8.30",
+	"solcLongVersion": "0.8.30+commit.73712a01",
+	"input": {
+		"language": "Solidity",
+		"sources": {
+			"contracts/struct/KlineStruct.sol": {
+				"content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.0;\r\nenum Interval {\r\n    OneSecond,\r\n    OneMinute,\r\n    ThreeMinutes,\r\n    FiveMinutes,\r\n    FifteenMinutes,\r\n    ThirtyMinutes,\r\n    OneHour,\r\n    TwoHours,\r\n    FourHours,\r\n    SixHours,\r\n    EightHours,\r\n    TwelveHours,\r\n    OneDay,\r\n    ThreeDays,\r\n    OneWeek,\r\n    OneMonth\r\n}\r\nstruct KlineRecord {\r\n    uint64 t;    // startTime\r\n    uint64 T;    // endTime\r\n    string s;    // symbol\r\n    string i;      // interval\r\n    int256 f;    // firstTradeId\r\n    uint256 L;    // lastTradeId\r\n    string o;    // open\r\n    string c;    // close\r\n    string h;    // high\r\n    string l;    // low\r\n    string v;    // volume\r\n    uint256 n;    // trades\r\n    bool x;       // x (no change since name and comment are the same)\r\n    string q;    // quoteVolume\r\n    string V;    // takerBuyVolume\r\n    string Q;    // takerBuyQuoteVol\r\n    string B;     // ignoredField\r\n}\r\n\r\nstruct KlineResponse {\r\n    string e; //\r\n    uint E;\r\n    string s ; // symbol\r\n    KlineRecord k;\r\n}"
+			}
+		},
+		"settings": {
+			"optimizer": {
+				"enabled": true,
+				"runs": 200
+			},
+			"outputSelection": {
+				"*": {
+					"": [
+						"ast"
+					],
+					"*": [
+						"abi",
+						"metadata",
+						"devdoc",
+						"userdoc",
+						"storageLayout",
+						"evm.legacyAssembly",
+						"evm.bytecode",
+						"evm.deployedBytecode",
+						"evm.methodIdentifiers",
+						"evm.gasEstimates",
+						"evm.assembly"
+					]
+				}
+			},
+			"remappings": []
+		}
+	},
+	"output": {
+		"sources": {
+			"contracts/struct/KlineStruct.sol": {
+				"ast": {
+					"absolutePath": "contracts/struct/KlineStruct.sol",
+					"exportedSymbols": {
+						"Interval": [
+							18
+						],
+						"KlineRecord": [
+							53
+						],
+						"KlineResponse": [
+							63
+						]
+					},
+					"id": 64,
+					"license": "MIT",
+					"nodeType": "SourceUnit",
+					"nodes": [
+						{
+							"id": 1,
+							"literals": [
+								"solidity",
+								"^",
+								"0.8",
+								".0"
+							],
+							"nodeType": "PragmaDirective",
+							"src": "33:23:0"
+						},
+						{
+							"canonicalName": "Interval",
+							"id": 18,
+							"members": [
+								{
+									"id": 2,
+									"name": "OneSecond",
+									"nameLocation": "79:9:0",
+									"nodeType": "EnumValue",
+									"src": "79:9:0"
+								},
+								{
+									"id": 3,
+									"name": "OneMinute",
+									"nameLocation": "95:9:0",
+									"nodeType": "EnumValue",
+									"src": "95:9:0"
+								},
+								{
+									"id": 4,
+									"name": "ThreeMinutes",
+									"nameLocation": "111:12:0",
+									"nodeType": "EnumValue",
+									"src": "111:12:0"
+								},
+								{
+									"id": 5,
+									"name": "FiveMinutes",
+									"nameLocation": "130:11:0",
+									"nodeType": "EnumValue",
+									"src": "130:11:0"
+								},
+								{
+									"id": 6,
+									"name": "FifteenMinutes",
+									"nameLocation": "148:14:0",
+									"nodeType": "EnumValue",
+									"src": "148:14:0"
+								},
+								{
+									"id": 7,
+									"name": "ThirtyMinutes",
+									"nameLocation": "169:13:0",
+									"nodeType": "EnumValue",
+									"src": "169:13:0"
+								},
+								{
+									"id": 8,
+									"name": "OneHour",
+									"nameLocation": "189:7:0",
+									"nodeType": "EnumValue",
+									"src": "189:7:0"
+								},
+								{
+									"id": 9,
+									"name": "TwoHours",
+									"nameLocation": "203:8:0",
+									"nodeType": "EnumValue",
+									"src": "203:8:0"
+								},
+								{
+									"id": 10,
+									"name": "FourHours",
+									"nameLocation": "218:9:0",
+									"nodeType": "EnumValue",
+									"src": "218:9:0"
+								},
+								{
+									"id": 11,
+									"name": "SixHours",
+									"nameLocation": "234:8:0",
+									"nodeType": "EnumValue",
+									"src": "234:8:0"
+								},
+								{
+									"id": 12,
+									"name": "EightHours",
+									"nameLocation": "249:10:0",
+									"nodeType": "EnumValue",
+									"src": "249:10:0"
+								},
+								{
+									"id": 13,
+									"name": "TwelveHours",
+									"nameLocation": "266:11:0",
+									"nodeType": "EnumValue",
+									"src": "266:11:0"
+								},
+								{
+									"id": 14,
+									"name": "OneDay",
+									"nameLocation": "284:6:0",
+									"nodeType": "EnumValue",
+									"src": "284:6:0"
+								},
+								{
+									"id": 15,
+									"name": "ThreeDays",
+									"nameLocation": "297:9:0",
+									"nodeType": "EnumValue",
+									"src": "297:9:0"
+								},
+								{
+									"id": 16,
+									"name": "OneWeek",
+									"nameLocation": "313:7:0",
+									"nodeType": "EnumValue",
+									"src": "313:7:0"
+								},
+								{
+									"id": 17,
+									"name": "OneMonth",
+									"nameLocation": "327:8:0",
+									"nodeType": "EnumValue",
+									"src": "327:8:0"
+								}
+							],
+							"name": "Interval",
+							"nameLocation": "63:8:0",
+							"nodeType": "EnumDefinition",
+							"src": "58:280:0"
+						},
+						{
+							"canonicalName": "KlineRecord",
+							"id": 53,
+							"members": [
+								{
+									"constant": false,
+									"id": 20,
+									"mutability": "mutable",
+									"name": "t",
+									"nameLocation": "373:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "366:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_uint64",
+										"typeString": "uint64"
+									},
+									"typeName": {
+										"id": 19,
+										"name": "uint64",
+										"nodeType": "ElementaryTypeName",
+										"src": "366:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_uint64",
+											"typeString": "uint64"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 22,
+									"mutability": "mutable",
+									"name": "T",
+									"nameLocation": "404:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "397:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_uint64",
+										"typeString": "uint64"
+									},
+									"typeName": {
+										"id": 21,
+										"name": "uint64",
+										"nodeType": "ElementaryTypeName",
+										"src": "397:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_uint64",
+											"typeString": "uint64"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 24,
+									"mutability": "mutable",
+									"name": "s",
+									"nameLocation": "433:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "426:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 23,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "426:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 26,
+									"mutability": "mutable",
+									"name": "i",
+									"nameLocation": "461:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "454:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 25,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "454:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 28,
+									"mutability": "mutable",
+									"name": "f",
+									"nameLocation": "493:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "486:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_int256",
+										"typeString": "int256"
+									},
+									"typeName": {
+										"id": 27,
+										"name": "int256",
+										"nodeType": "ElementaryTypeName",
+										"src": "486:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_int256",
+											"typeString": "int256"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 30,
+									"mutability": "mutable",
+									"name": "L",
+									"nameLocation": "528:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "520:9:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_uint256",
+										"typeString": "uint256"
+									},
+									"typeName": {
+										"id": 29,
+										"name": "uint256",
+										"nodeType": "ElementaryTypeName",
+										"src": "520:7:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_uint256",
+											"typeString": "uint256"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 32,
+									"mutability": "mutable",
+									"name": "o",
+									"nameLocation": "561:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "554:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 31,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "554:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 34,
+									"mutability": "mutable",
+									"name": "c",
+									"nameLocation": "587:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "580:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 33,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "580:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 36,
+									"mutability": "mutable",
+									"name": "h",
+									"nameLocation": "614:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "607:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 35,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "607:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 38,
+									"mutability": "mutable",
+									"name": "l",
+									"nameLocation": "640:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "633:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 37,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "633:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 40,
+									"mutability": "mutable",
+									"name": "v",
+									"nameLocation": "665:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "658:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 39,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "658:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 42,
+									"mutability": "mutable",
+									"name": "n",
+									"nameLocation": "694:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "686:9:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_uint256",
+										"typeString": "uint256"
+									},
+									"typeName": {
+										"id": 41,
+										"name": "uint256",
+										"nodeType": "ElementaryTypeName",
+										"src": "686:7:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_uint256",
+											"typeString": "uint256"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 44,
+									"mutability": "mutable",
+									"name": "x",
+									"nameLocation": "720:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "715:6:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_bool",
+										"typeString": "bool"
+									},
+									"typeName": {
+										"id": 43,
+										"name": "bool",
+										"nodeType": "ElementaryTypeName",
+										"src": "715:4:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_bool",
+											"typeString": "bool"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 46,
+									"mutability": "mutable",
+									"name": "q",
+									"nameLocation": "794:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "787:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 45,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "787:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 48,
+									"mutability": "mutable",
+									"name": "V",
+									"nameLocation": "827:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "820:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 47,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "820:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 50,
+									"mutability": "mutable",
+									"name": "Q",
+									"nameLocation": "863:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "856:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 49,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "856:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 52,
+									"mutability": "mutable",
+									"name": "B",
+									"nameLocation": "901:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 53,
+									"src": "894:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 51,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "894:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								}
+							],
+							"name": "KlineRecord",
+							"nameLocation": "347:11:0",
+							"nodeType": "StructDefinition",
+							"scope": 64,
+							"src": "340:586:0",
+							"visibility": "public"
+						},
+						{
+							"canonicalName": "KlineResponse",
+							"id": 63,
+							"members": [
+								{
+									"constant": false,
+									"id": 55,
+									"mutability": "mutable",
+									"name": "e",
+									"nameLocation": "965:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 63,
+									"src": "958:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 54,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "958:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 57,
+									"mutability": "mutable",
+									"name": "E",
+									"nameLocation": "981:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 63,
+									"src": "976:6:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_uint256",
+										"typeString": "uint256"
+									},
+									"typeName": {
+										"id": 56,
+										"name": "uint",
+										"nodeType": "ElementaryTypeName",
+										"src": "976:4:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_uint256",
+											"typeString": "uint256"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 59,
+									"mutability": "mutable",
+									"name": "s",
+									"nameLocation": "996:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 63,
+									"src": "989:8:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_string_storage_ptr",
+										"typeString": "string"
+									},
+									"typeName": {
+										"id": 58,
+										"name": "string",
+										"nodeType": "ElementaryTypeName",
+										"src": "989:6:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_string_storage_ptr",
+											"typeString": "string"
+										}
+									},
+									"visibility": "internal"
+								},
+								{
+									"constant": false,
+									"id": 62,
+									"mutability": "mutable",
+									"name": "k",
+									"nameLocation": "1027:1:0",
+									"nodeType": "VariableDeclaration",
+									"scope": 63,
+									"src": "1015:13:0",
+									"stateVariable": false,
+									"storageLocation": "default",
+									"typeDescriptions": {
+										"typeIdentifier": "t_struct$_KlineRecord_$53_storage_ptr",
+										"typeString": "struct KlineRecord"
+									},
+									"typeName": {
+										"id": 61,
+										"nodeType": "UserDefinedTypeName",
+										"pathNode": {
+											"id": 60,
+											"name": "KlineRecord",
+											"nameLocations": [
+												"1015:11:0"
+											],
+											"nodeType": "IdentifierPath",
+											"referencedDeclaration": 53,
+											"src": "1015:11:0"
+										},
+										"referencedDeclaration": 53,
+										"src": "1015:11:0",
+										"typeDescriptions": {
+											"typeIdentifier": "t_struct$_KlineRecord_$53_storage_ptr",
+											"typeString": "struct KlineRecord"
+										}
+									},
+									"visibility": "internal"
+								}
+							],
+							"name": "KlineResponse",
+							"nameLocation": "937:13:0",
+							"nodeType": "StructDefinition",
+							"scope": 64,
+							"src": "930:102:0",
+							"visibility": "public"
+						}
+					],
+					"src": "33:999:0"
+				},
+				"id": 0
+			}
+		}
+	}
+}

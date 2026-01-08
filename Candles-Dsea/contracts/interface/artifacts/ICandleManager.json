@@ -1,0 +1,309 @@
+{
+	"deploy": {
+		"VM:-": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"main:1": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"ropsten:3": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"rinkeby:4": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"kovan:42": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"goerli:5": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"Custom": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		}
+	},
+	"data": {
+		"bytecode": {
+			"generatedSources": [],
+			"linkReferences": {},
+			"object": "",
+			"opcodes": "",
+			"sourceMap": ""
+		},
+		"deployedBytecode": {
+			"generatedSources": [],
+			"immutableReferences": {},
+			"linkReferences": {},
+			"object": "",
+			"opcodes": "",
+			"sourceMap": ""
+		},
+		"gasEstimates": null,
+		"methodIdentifiers": {
+			"addCandle((uint64,uint256,uint256,uint256,uint256,uint256,uint64,uint256,uint32,uint256,uint256,uint256,bool))": "1afb1a3e",
+			"candleCount()": "a6478d97",
+			"getCandles()": "ea6c8353"
+		}
+	},
+	"abi": [
+		{
+			"anonymous": false,
+			"inputs": [
+				{
+					"indexed": false,
+					"internalType": "uint64",
+					"name": "openTime",
+					"type": "uint64"
+				},
+				{
+					"indexed": false,
+					"internalType": "string",
+					"name": "openPrice",
+					"type": "string"
+				},
+				{
+					"indexed": false,
+					"internalType": "string",
+					"name": "highPrice",
+					"type": "string"
+				},
+				{
+					"indexed": false,
+					"internalType": "string",
+					"name": "lowPrice",
+					"type": "string"
+				},
+				{
+					"indexed": false,
+					"internalType": "string",
+					"name": "closePrice",
+					"type": "string"
+				},
+				{
+					"indexed": false,
+					"internalType": "string",
+					"name": "volume",
+					"type": "string"
+				},
+				{
+					"indexed": false,
+					"internalType": "uint64",
+					"name": "closeTime",
+					"type": "uint64"
+				},
+				{
+					"indexed": false,
+					"internalType": "string",
+					"name": "quoteAssetVolume",
+					"type": "string"
+				},
+				{
+					"indexed": false,
+					"internalType": "uint32",
+					"name": "numberOfTrades",
+					"type": "uint32"
+				},
+				{
+					"indexed": false,
+					"internalType": "string",
+					"name": "takerBuyBaseVolume",
+					"type": "string"
+				},
+				{
+					"indexed": false,
+					"internalType": "string",
+					"name": "takerBuyQuoteVolume",
+					"type": "string"
+				},
+				{
+					"indexed": false,
+					"internalType": "bool",
+					"name": "isClose",
+					"type": "bool"
+				}
+			],
+			"name": "CandleCreated",
+			"type": "event"
+		},
+		{
+			"inputs": [
+				{
+					"components": [
+						{
+							"internalType": "uint64",
+							"name": "openTime",
+							"type": "uint64"
+						},
+						{
+							"internalType": "uint256",
+							"name": "openPrice",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "highPrice",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "lowPrice",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "closePrice",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "volume",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint64",
+							"name": "closeTime",
+							"type": "uint64"
+						},
+						{
+							"internalType": "uint256",
+							"name": "quoteAssetVolume",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint32",
+							"name": "numberOfTrades",
+							"type": "uint32"
+						},
+						{
+							"internalType": "uint256",
+							"name": "takerBuyBaseVolume",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "takerBuyQuoteVolume",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "unused",
+							"type": "uint256"
+						},
+						{
+							"internalType": "bool",
+							"name": "isClose",
+							"type": "bool"
+						}
+					],
+					"internalType": "struct CandleRecord",
+					"name": "candle",
+					"type": "tuple"
+				}
+			],
+			"name": "addCandle",
+			"outputs": [],
+			"stateMutability": "nonpayable",
+			"type": "function"
+		},
+		{
+			"inputs": [],
+			"name": "candleCount",
+			"outputs": [
+				{
+					"internalType": "uint256",
+					"name": "",
+					"type": "uint256"
+				}
+			],
+			"stateMutability": "view",
+			"type": "function"
+		},
+		{
+			"inputs": [],
+			"name": "getCandles",
+			"outputs": [
+				{
+					"components": [
+						{
+							"internalType": "uint64",
+							"name": "openTime",
+							"type": "uint64"
+						},
+						{
+							"internalType": "uint256",
+							"name": "openPrice",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "highPrice",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "lowPrice",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "closePrice",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "volume",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint64",
+							"name": "closeTime",
+							"type": "uint64"
+						},
+						{
+							"internalType": "uint256",
+							"name": "quoteAssetVolume",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint32",
+							"name": "numberOfTrades",
+							"type": "uint32"
+						},
+						{
+							"internalType": "uint256",
+							"name": "takerBuyBaseVolume",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "takerBuyQuoteVolume",
+							"type": "uint256"
+						},
+						{
+							"internalType": "uint256",
+							"name": "unused",
+							"type": "uint256"
+						},
+						{
+							"internalType": "bool",
+							"name": "isClose",
+							"type": "bool"
+						}
+					],
+					"internalType": "struct CandleRecord[]",
+					"name": "",
+					"type": "tuple[]"
+				}
+			],
+			"stateMutability": "view",
+			"type": "function"
+		}
+	]
+}
